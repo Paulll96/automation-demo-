@@ -1,9 +1,9 @@
 FROM eclipse-temurin:11-jdk
 
 WORKDIR /app
-
+COPY . .
 RUN javac main.java
 
-COPY . .
+
 
 CMD ["java","main"]
